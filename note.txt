@@ -15,7 +15,7 @@
 - aws sqs list-queues
 - $URL1 = "Paste-maintenance-team-QueueUrl-here"
 - $URL2 = "Paste-lab-management-QueueUrl-here"
-## Role 4 (IAM - Integration)
+## Role 4 (IAM - Integration - Testing)
 - aws sqs get-queue-attributes --queue-url $URL1 --attribute-names QueueArn
 - aws sqs get-queue-attributes --queue-url $URL2 --attribute-names QueueArn
 - $ARN1 = "Paste-maintenance-team-QueueArn-here"
@@ -23,6 +23,8 @@
 - aws sns subscribe --topic-arn $TOPIC --protocol sqs --notification-endpoint $ARN1
 - aws sns subscribe --topic-arn $TOPIC --protocol sqs --notification-endpoint $ARN2
 - aws sns list-subscriptions-by-topic --topic-arn $TOPIC
+
+## Testing
 - aws sns publish --topic-arn $TOPIC --message "Test Fan Out Message"
 - aws sqs receive-message --queue-url $URL1
 - aws sqs receive-message --queue-url $URL2
