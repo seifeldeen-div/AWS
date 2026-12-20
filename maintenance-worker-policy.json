@@ -1,0 +1,27 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadMaintenancePhotos",
+      "Effect": "Allow",
+      "Action": [
+        "s3:GetObject"
+      ],
+      "Resource": "arn:aws:s3:::lab-maintenance-files/requests/*"
+    },
+    {
+      "Sid": "ConsumeMaintenanceQueues",
+      "Effect": "Allow",
+      "Action": [
+        "sqs:ReceiveMessage",
+        "sqs:DeleteMessage",
+        "sqs:GetQueueAttributes",
+        "sqs:ChangeMessageVisibility"
+      ],
+      "Resource": [
+        "arn:aws:sqs:us-east-1:000000000000:maintenance-team",
+        "arn:aws:sqs:us-east-1:000000000000:lab-management"
+      ]
+    }
+  ]
+}
