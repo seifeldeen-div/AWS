@@ -32,9 +32,11 @@
 ## policies
 ! aws iam create-policy --policy-name MaintenanceS3SNSPolicy --policy-document file://request-submitter-policy.json
 ! aws iam create-policy --policy-name MaintenanceSQSWorkerPolicy --policy-document file://maintenance-worker-policy.json
+- aws iam  list-policies
 
 ! aws iam create-user --user-name maintenance-submitter
 ! aws iam create-user --user-name maintenance-worker
+-  aws iam  list-users
 
 ! aws iam attach-user-policy --user-name maintenance-submitter --policy-arn arn:aws:iam::000000000000:policy/MaintenanceS3SNSPolicy
 ! aws iam attach-user-policy --user-name maintenance-worker --policy-arn arn:aws:iam::000000000000:policy/MaintenanceSQSWorkerPolicy
