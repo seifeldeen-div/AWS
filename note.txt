@@ -43,3 +43,6 @@
 
 ! aws iam list-attached-user-policies --user-name maintenance-submitter
 ! aws iam list-attached-user-policies --user-name maintenance-worker
+
+## Access Key (Test Rules Polices)
+
