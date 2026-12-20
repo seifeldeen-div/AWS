@@ -45,4 +45,32 @@
 ! aws iam list-attached-user-policies --user-name maintenance-worker
 
 ## Access Key (Test Rules Polices)
+! aws iam create-access-key --user-name maintenance-submitter
+! aws iam create-access-key --user-name maintenance-worker
 
+! aws configure --profile maintenance-submitter
+! aws configure --profile maintenance-worker
+
+! aws sts get-caller-identity --profile maintenance-submitter
+! aws sts get-caller-identity --profile maintenance-worker
+
+## test promissions
+! aws s3 cp .\pc15.jpg s3://lab-maintenance-files/requests/pc15.jpg --profile maintenance-submitter
+! aws sns publish --topic-arn $TOPIC --message "Test from Submitter" --profile maintenance-submitter
+
+! aws s3 cp s3://lab-maintenance-files/requests/pc15.jpg .\submitter-test.jpg --profile maintenance-submitter
+! aws sqs receive-message --queue-url $URL1 --profile maintenance-submitter
+
+! aws s3 cp s3://lab-maintenance-files/requests/pc15.jpg .\worker-test.jpg --profile maintenance-worker
+! aws sqs receive-message --queue-url $URL1 --max-number-of-messages 1 --wait-time-seconds 2 --profile maintenance-worker
+
+! aws s3 cp .\pc15.jpg s3://lab-maintenance-files/requests/worker-test.jpg --profile maintenance-worker
+! aws sns publish --topic-arn $TOPIC --message "Test from Worker" --profile maintenance-worker
+
+## FLOCI CONFIGURATION
+! $env:FLOCI_SERVICES_IAM_ENABLED = "true"
+! $env:FLOCI_SERVICES_IAM_ENFORCEMENT_ENABLED = "true"
+! $env:FLOCI_AUTH_VALIDATE_SIGNATURES = "true"
+
+! Remove-Item Env:AWS_ACCESS_KEY_ID -ErrorAction SilentlyContinue
+! Remove-Item Env:AWS_SECRET_ACCESS_KEY -ErrorAction SilentlyContinue
