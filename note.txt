@@ -26,8 +26,8 @@
 
 ## Testing
 - aws sns publish --topic-arn $TOPIC --message "Test Fan Out Message"
-- aws sqs receive-message --queue-url $URL1
-- aws sqs receive-message --queue-url $URL2
+? aws sqs receive-message --queue-url $URL1
+? aws sqs receive-message --queue-url $URL2
 
 ## policies
 ! aws iam create-policy --policy-name MaintenanceS3SNSPolicy --policy-document file://request-submitter-policy.json
