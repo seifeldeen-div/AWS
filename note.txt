@@ -15,8 +15,6 @@
 - aws sqs list-queues
 - $URL1 = "Paste-maintenance-team-QueueUrl-here"
 - $URL2 = "Paste-lab-management-QueueUrl-here"
-- aws sqs receive-message --queue-url $URL1
-- aws sqs receive-message --queue-url $URL2
 ## Role 4 (IAM - Integration)
 - aws sqs get-queue-attributes --queue-url $URL1 --attribute-names QueueArn
 - aws sqs get-queue-attributes --queue-url $URL2 --attribute-names QueueArn
