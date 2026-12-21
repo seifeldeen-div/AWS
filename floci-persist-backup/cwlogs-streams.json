@@ -1,0 +1,22 @@
+{
+  "000000000000/us-east-1::/floci/ui::2026/12/20/ce05beb8" : {
+    "logGroupName" : "/floci/ui",
+    "logStreamName" : "2026/12/20/ce05beb8",
+    "createdTime" : 1797790627551,
+    "firstEventTimestamp" : 1797790629705,
+    "lastEventTimestamp" : 1797790846653,
+    "lastIngestionTime" : 1797790846653,
+    "uploadSequenceToken" : "c742a957-4b32-4059-a9f7-870584b29d5d",
+    "storedBytes" : 16881
+  },
+  "000000000000/us-east-1::/floci/ui::2026/12/20/3ce58b6f" : {
+    "logGroupName" : "/floci/ui",
+    "logStreamName" : "2026/12/20/3ce58b6f",
+    "createdTime" : 1797792996108,
+    "firstEventTimestamp" : 1797792998153,
+    "lastEventTimestamp" : 1797793108554,
+    "lastIngestionTime" : 1797793108554,
+    "uploadSequenceToken" : "4ac3597c-24e5-40b8-97de-310dcd8770ea",
+    "storedBytes" : 33425
+  }
+}

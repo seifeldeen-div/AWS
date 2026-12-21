@@ -1,0 +1,32 @@
+{
+  "000000000000/us-east-1::/000000000000/lab-management" : {
+    "queueName" : "lab-management",
+    "queueUrl" : "http://localhost:4566/000000000000/lab-management",
+    "accountId" : "000000000000",
+    "attributes" : {
+      "ReceiveMessageWaitTimeSeconds" : "0",
+      "DelaySeconds" : "0",
+      "MessageRetentionPeriod" : "345600",
+      "MaximumMessageSize" : "1048576",
+      "VisibilityTimeout" : "30"
+    },
+    "tags" : { },
+    "createdTimestamp" : "2026-12-20T18:51:04.027536923Z",
+    "lastModifiedTimestamp" : "2026-12-20T18:51:04.027537023Z"
+  },
+  "000000000000/us-east-1::/000000000000/maintenance-team" : {
+    "queueName" : "maintenance-team",
+    "queueUrl" : "http://localhost:4566/000000000000/maintenance-team",
+    "accountId" : "000000000000",
+    "attributes" : {
+      "ReceiveMessageWaitTimeSeconds" : "0",
+      "DelaySeconds" : "0",
+      "MessageRetentionPeriod" : "345600",
+      "MaximumMessageSize" : "1048576",
+      "VisibilityTimeout" : "30"
+    },
+    "tags" : { },
+    "createdTimestamp" : "2026-12-20T18:50:56.410489675Z",
+    "lastModifiedTimestamp" : "2026-12-20T18:50:56.410490075Z"
+  }
+}

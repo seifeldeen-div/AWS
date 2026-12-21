@@ -1,0 +1,46 @@
+{
+  "000000000000/arn:aws:iam::000000000000:policy/MaintenanceSQSWorkerPolicy" : {
+    "policyId" : "ANPAEDOYTTDIARQCOM0V",
+    "policyName" : "MaintenanceSQSWorkerPolicy",
+    "path" : "/",
+    "arn" : "arn:aws:iam::000000000000:policy/MaintenanceSQSWorkerPolicy",
+    "description" : null,
+    "defaultVersionId" : "v1",
+    "attachmentCount" : 1,
+    "nextVersionNumber" : 2,
+    "createDate" : "2026-12-20T18:54:34.913463586Z",
+    "updateDate" : "2026-12-20T18:54:34.913463586Z",
+    "tags" : { },
+    "versions" : {
+      "v1" : {
+        "versionId" : "v1",
+        "document" : "{\n  \"Version\": \"2012-10-17\",\n  \"Statement\": [\n    {\n      \"Sid\": \"ReadMaintenancePhotos\",\n      \"Effect\": \"Allow\",\n      \"Action\": [\n        \"s3:GetObject\"\n      ],\n      \"Resource\": \"arn:aws:s3:::lab-maintenance-files/requests/*\"\n    },\n    {\n      \"Sid\": \"ConsumeMaintenanceQueues\",\n      \"Effect\": \"Allow\",\n      \"Action\": [\n        \"sqs:ReceiveMessage\",\n        \"sqs:DeleteMessage\",\n        \"sqs:GetQueueAttributes\",\n        \"sqs:ChangeMessageVisibility\"\n      ],\n      \"Resource\": [\n        \"arn:aws:sqs:us-east-1:000000000000:maintenance-team\",\n        \"arn:aws:sqs:us-east-1:000000000000:lab-management\"\n      ]\n    }\n  ]\n}",
+        "defaultVersion" : true,
+        "createDate" : "2026-12-20T18:54:34.913463586Z"
+      }
+    },
+    "defaultDocument" : "{\n  \"Version\": \"2012-10-17\",\n  \"Statement\": [\n    {\n      \"Sid\": \"ReadMaintenancePhotos\",\n      \"Effect\": \"Allow\",\n      \"Action\": [\n        \"s3:GetObject\"\n      ],\n      \"Resource\": \"arn:aws:s3:::lab-maintenance-files/requests/*\"\n    },\n    {\n      \"Sid\": \"ConsumeMaintenanceQueues\",\n      \"Effect\": \"Allow\",\n      \"Action\": [\n        \"sqs:ReceiveMessage\",\n        \"sqs:DeleteMessage\",\n        \"sqs:GetQueueAttributes\",\n        \"sqs:ChangeMessageVisibility\"\n      ],\n      \"Resource\": [\n        \"arn:aws:sqs:us-east-1:000000000000:maintenance-team\",\n        \"arn:aws:sqs:us-east-1:000000000000:lab-management\"\n      ]\n    }\n  ]\n}"
+  },
+  "000000000000/arn:aws:iam::000000000000:policy/MaintenanceS3SNSPolicy" : {
+    "policyId" : "ANPAFVJ2BYED8LPWMYVY",
+    "policyName" : "MaintenanceS3SNSPolicy",
+    "path" : "/",
+    "arn" : "arn:aws:iam::000000000000:policy/MaintenanceS3SNSPolicy",
+    "description" : null,
+    "defaultVersionId" : "v1",
+    "attachmentCount" : 1,
+    "nextVersionNumber" : 2,
+    "createDate" : "2026-12-20T18:54:25.753767258Z",
+    "updateDate" : "2026-12-20T18:54:25.753767258Z",
+    "tags" : { },
+    "versions" : {
+      "v1" : {
+        "versionId" : "v1",
+        "document" : "{\n  \"Version\": \"2012-10-17\",\n  \"Statement\": [\n    {\n      \"Sid\": \"UploadMaintenancePhotos\",\n      \"Effect\": \"Allow\",\n      \"Action\": [\n        \"s3:PutObject\"\n      ],\n      \"Resource\": \"arn:aws:s3:::lab-maintenance-files/requests/*\"\n    },\n    {\n      \"Sid\": \"PublishMaintenanceNotifications\",\n      \"Effect\": \"Allow\",\n      \"Action\": [\n        \"sns:Publish\"\n      ],\n      \"Resource\": \"arn:aws:sns:us-east-1:000000000000:lab-maintenance\"\n    }\n  ]\n}",
+        "defaultVersion" : true,
+        "createDate" : "2026-12-20T18:54:25.753767258Z"
+      }
+    },
+    "defaultDocument" : "{\n  \"Version\": \"2012-10-17\",\n  \"Statement\": [\n    {\n      \"Sid\": \"UploadMaintenancePhotos\",\n      \"Effect\": \"Allow\",\n      \"Action\": [\n        \"s3:PutObject\"\n      ],\n      \"Resource\": \"arn:aws:s3:::lab-maintenance-files/requests/*\"\n    },\n    {\n      \"Sid\": \"PublishMaintenanceNotifications\",\n      \"Effect\": \"Allow\",\n      \"Action\": [\n        \"sns:Publish\"\n      ],\n      \"Resource\": \"arn:aws:sns:us-east-1:000000000000:lab-maintenance\"\n    }\n  ]\n}"
+  }
+}
