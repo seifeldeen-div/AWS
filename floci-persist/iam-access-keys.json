@@ -1,0 +1,26 @@
+{
+  "000000000000/AKIAI6PWE10MKZN0CVM1" : {
+    "accessKeyId" : "AKIAI6PWE10MKZN0CVM1",
+    "secretAccessKey" : "uTqQPiPqHnt1MGTQ3uLlFfDDvhhwpKST6DqiWTPW",
+    "userName" : "maintenance-worker",
+    "status" : "Active",
+    "createDate" : "2026-12-20T20:46:27.253339034Z",
+    "lastUsed" : {
+      "lastUsedDate" : "2026-12-20T21:14:02.063935033Z",
+      "region" : "us-east-1",
+      "serviceName" : "sts"
+    }
+  },
+  "000000000000/AKIA96CWF9OPCCCDQEY3" : {
+    "accessKeyId" : "AKIA96CWF9OPCCCDQEY3",
+    "secretAccessKey" : "FOBqRJzW1S2U5TftXSnCMPw/F48TP/CS331+QKCW",
+    "userName" : "maintenance-submitter",
+    "status" : "Active",
+    "createDate" : "2026-12-20T20:46:04.228461383Z",
+    "lastUsed" : {
+      "lastUsedDate" : "2026-12-21T05:25:55.216065277Z",
+      "region" : "us-east-1",
+      "serviceName" : "s3"
+    }
+  }
+}

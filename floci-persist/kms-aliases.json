@@ -1,0 +1,152 @@
+{
+  "000000000000/us-east-1::alias/aws/ssm" : {
+    "aliasName" : "alias/aws/ssm",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/ssm",
+    "targetKeyId" : "af06eeb3-8180-45c7-a65e-269b042e2a55",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/acm" : {
+    "aliasName" : "alias/aws/acm",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/acm",
+    "targetKeyId" : "569bf3ff-44c7-474e-9abc-4f453495dd09",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/fsx" : {
+    "aliasName" : "alias/aws/fsx",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/fsx",
+    "targetKeyId" : "6c4550d2-f4db-4d45-b861-e0ea214faf51",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/dms" : {
+    "aliasName" : "alias/aws/dms",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/dms",
+    "targetKeyId" : "ded5ec9e-2f67-4247-84ed-6ffcbc3abf80",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/kinesisvideo" : {
+    "aliasName" : "alias/aws/kinesisvideo",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/kinesisvideo",
+    "targetKeyId" : "193e5408-496e-4a69-bbb7-3ff1eaebd0bf",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/codeartifact" : {
+    "aliasName" : "alias/aws/codeartifact",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/codeartifact",
+    "targetKeyId" : "2ead489e-9b4e-490a-9ffc-7e390755b74e",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/workspaces" : {
+    "aliasName" : "alias/aws/workspaces",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/workspaces",
+    "targetKeyId" : "7eb65193-97f3-4077-a69c-441079cc6667",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/rds" : {
+    "aliasName" : "alias/aws/rds",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/rds",
+    "targetKeyId" : "fdcfe818-5bc9-4800-9810-3fa4ada8b9b3",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/elasticfilesystem" : {
+    "aliasName" : "alias/aws/elasticfilesystem",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/elasticfilesystem",
+    "targetKeyId" : "8627989c-4b46-4423-8790-fcbe9adea396",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/es" : {
+    "aliasName" : "alias/aws/es",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/es",
+    "targetKeyId" : "dc72d976-6425-4f91-aa1e-946ec49f3c0e",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/sns" : {
+    "aliasName" : "alias/aws/sns",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/sns",
+    "targetKeyId" : "30a4ff34-739f-4d45-931a-0c48525fdf41",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/lambda" : {
+    "aliasName" : "alias/aws/lambda",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/lambda",
+    "targetKeyId" : "c8716a34-2d9b-455b-a967-64a9b0f0aa62",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/ebs" : {
+    "aliasName" : "alias/aws/ebs",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/ebs",
+    "targetKeyId" : "437fa61c-174f-4e89-b5cd-dec975e64266",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/kinesis" : {
+    "aliasName" : "alias/aws/kinesis",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/kinesis",
+    "targetKeyId" : "658117aa-4407-4ca4-b5c8-9895502651f3",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/secretsmanager" : {
+    "aliasName" : "alias/aws/secretsmanager",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/secretsmanager",
+    "targetKeyId" : "44cb935d-fa55-4f60-869d-f5d0c2c5f6d8",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/codecommit" : {
+    "aliasName" : "alias/aws/codecommit",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/codecommit",
+    "targetKeyId" : "16b03703-3b09-4e42-93bd-1f123ad8a81b",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/redshift" : {
+    "aliasName" : "alias/aws/redshift",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/redshift",
+    "targetKeyId" : "87ba333f-31e2-4367-a85d-ae794b06f8ad",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/s3" : {
+    "aliasName" : "alias/aws/s3",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/s3",
+    "targetKeyId" : "2798a853-c975-4bfc-81d9-de6143332947",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/ses" : {
+    "aliasName" : "alias/aws/ses",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/ses",
+    "targetKeyId" : "9f358fae-4d0e-443e-ad66-5fc6549e6fbb",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/dynamodb" : {
+    "aliasName" : "alias/aws/dynamodb",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/dynamodb",
+    "targetKeyId" : "71b625d6-4554-4098-95a1-3a590cc9cd9d",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/backup" : {
+    "aliasName" : "alias/aws/backup",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/backup",
+    "targetKeyId" : "c90abf6a-0b2e-4927-8d1c-293c811f100d",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/sqs" : {
+    "aliasName" : "alias/aws/sqs",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/sqs",
+    "targetKeyId" : "50122d0a-897b-4e5e-b2eb-a3c4f55af977",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/ecr" : {
+    "aliasName" : "alias/aws/ecr",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/ecr",
+    "targetKeyId" : "22a0165d-1f93-40d8-997d-49962ed5fc35",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/glue" : {
+    "aliasName" : "alias/aws/glue",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/glue",
+    "targetKeyId" : "9fa8eca9-3480-47ef-83b9-bc5d6f823745",
+    "creationDate" : 1797790632
+  },
+  "000000000000/us-east-1::alias/aws/kafka" : {
+    "aliasName" : "alias/aws/kafka",
+    "aliasArn" : "arn:aws:kms:us-east-1:000000000000:alias/aws/kafka",
+    "targetKeyId" : "4c3df6bb-1560-4b83-840b-cb7abfaea9cc",
+    "creationDate" : 1797790632
+  }
+}

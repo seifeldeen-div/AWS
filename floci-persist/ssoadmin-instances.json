@@ -1,0 +1,14 @@
+{
+  "000000000000/000000000000" : {
+    "instanceArn" : "arn:aws:sso:::instance/ssoins-7223b02a5d9f7c8e",
+    "identityStoreId" : "d-9067f2a3c1",
+    "name" : "floci-identity-center",
+    "ownerAccountId" : "000000000000",
+    "primaryRegion" : "us-east-1",
+    "createdDateEpochMillis" : 1797801293075,
+    "status" : "ACTIVE",
+    "statusReason" : null,
+    "accountInstance" : false,
+    "tags" : { }
+  }
+}

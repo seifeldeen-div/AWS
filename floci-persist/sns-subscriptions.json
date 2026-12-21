@@ -1,0 +1,20 @@
+{
+  "000000000000/sub::us-east-1::arn:aws:sns:us-east-1:000000000000:lab-maintenance:c80d577a-e3f1-4016-917f-30dd5ab103ed" : {
+    "accountId" : "000000000000",
+    "SubscriptionArn" : "arn:aws:sns:us-east-1:000000000000:lab-maintenance:c80d577a-e3f1-4016-917f-30dd5ab103ed",
+    "TopicArn" : "arn:aws:sns:us-east-1:000000000000:lab-maintenance",
+    "Protocol" : "sqs",
+    "Endpoint" : "arn:aws:sqs:us-east-1:000000000000:maintenance-team",
+    "Owner" : "000000000000",
+    "Attributes" : { }
+  },
+  "000000000000/sub::us-east-1::arn:aws:sns:us-east-1:000000000000:lab-maintenance:dd49df54-2aee-4f64-b033-8db55ec3f70f" : {
+    "accountId" : "000000000000",
+    "SubscriptionArn" : "arn:aws:sns:us-east-1:000000000000:lab-maintenance:dd49df54-2aee-4f64-b033-8db55ec3f70f",
+    "TopicArn" : "arn:aws:sns:us-east-1:000000000000:lab-maintenance",
+    "Protocol" : "sqs",
+    "Endpoint" : "arn:aws:sqs:us-east-1:000000000000:lab-management",
+    "Owner" : "000000000000",
+    "Attributes" : { }
+  }
+}

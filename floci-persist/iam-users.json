@@ -1,0 +1,28 @@
+{
+  "000000000000/maintenance-submitter" : {
+    "userId" : "AIDASKCJEDK92P5YEOVA",
+    "userName" : "maintenance-submitter",
+    "path" : "/",
+    "arn" : "arn:aws:iam::000000000000:user/maintenance-submitter",
+    "createDate" : "2026-12-20T18:55:15.924711769Z",
+    "passwordLastUsed" : null,
+    "tags" : { },
+    "groupNames" : [ ],
+    "attachedPolicyArns" : [ "arn:aws:iam::000000000000:policy/MaintenanceS3SNSPolicy" ],
+    "inlinePolicies" : { },
+    "permissionsBoundaryArn" : null
+  },
+  "000000000000/maintenance-worker" : {
+    "userId" : "AIDAYUC0DRFWQN9PQLTR",
+    "userName" : "maintenance-worker",
+    "path" : "/",
+    "arn" : "arn:aws:iam::000000000000:user/maintenance-worker",
+    "createDate" : "2026-12-20T18:55:23.671596959Z",
+    "passwordLastUsed" : null,
+    "tags" : { },
+    "groupNames" : [ ],
+    "attachedPolicyArns" : [ "arn:aws:iam::000000000000:policy/MaintenanceSQSWorkerPolicy" ],
+    "inlinePolicies" : { },
+    "permissionsBoundaryArn" : null
+  }
+}
